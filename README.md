@@ -147,8 +147,6 @@ GitHub: [Pranali-mcerc](https://github.com/Pranali-mcerc)
 If you find this project interesting, please consider giving this repository a star!
 
 ---
-
-**Built with ❤️ using React.js**
 ```
 
 **एक महत्त्वाची गोष्ट:** सध्याच्या version मध्ये AI forecasting, database आणि authentication अजून implement केलेले नाहीत. README मध्ये ते Future Scope म्हणूनच ठेवले आहेत. त्यामुळे interview मध्ये project बद्दल अचूक माहिती देता येईल.
